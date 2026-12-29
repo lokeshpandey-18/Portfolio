@@ -172,12 +172,12 @@ export const PROJECTS: ProjectItem[] = [
     ],
     techStack: ['Kotlin', 'Jetpack Compose', 'Material 3', 'Media3 ExoPlayer', 'Android'],
     githubUrl: 'https://github.com/lokeshpandey-18/song',
-    // Add a verified APK URL (e.g. from GitHub Releases or /Lucky-Music.apk in public/) to show the Download APK button:
-    // apkUrl: 'https://github.com/lokeshpandey-18/song/releases/latest/download/app-debug.apk',
+    apkUrl: '/Lucky-Music.apk',
     apkInstructions: [
-      'An APK file is not currently uploaded to the GitHub repository or Releases tab yet.',
-      'To build locally: clone the repository, open it in Android Studio, and build app-debug.apk (or upload it to GitHub Releases to enable direct download here).',
-      'On Android: tap the built APK in Files, allow "Install from unknown sources" if prompted, and grant Bluetooth + Notifications permissions on first launch.',
+      'Click "Download APK" to download Lucky-Music.apk (release build, ~3.8 MB).',
+      'Open Files / File Manager on your Android device and tap Lucky-Music.apk.',
+      'Allow "Install from unknown sources" for your browser or file manager if prompted.',
+      'Launch the app, grant Bluetooth + Notifications permissions, pair your speaker, and select your Bhajan & Pahadi song folders.',
     ],
     previewType: 'luckymusic',
   },

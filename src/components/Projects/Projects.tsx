@@ -213,8 +213,9 @@ export function Projects() {
                       {project.apkUrl && (
                         <a
                           href={project.apkUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
+                          download={project.apkUrl.startsWith('/') ? '' : undefined}
+                          target={project.apkUrl.startsWith('/') ? undefined : '_blank'}
+                          rel={project.apkUrl.startsWith('/') ? undefined : 'noopener noreferrer'}
                           className="inline-flex items-center gap-1.5 rounded-full bg-accent px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-accent-hover"
                         >
                           <Download className="h-3.5 w-3.5" />
