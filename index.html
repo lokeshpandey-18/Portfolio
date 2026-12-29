@@ -3,37 +3,118 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lokesh Pandey — Frontend Developer &amp; Freelancer</title>
+    <title>Lokesh Pandey — Frontend Developer &amp; Freelancer | Official Portfolio</title>
     <meta
       name="description"
-      content="Portfolio of Lokesh Pandey — Aspiring Frontend Developer and freelancer building responsive web applications, developer tools, offline apps, and Android experiences."
+      content="Official portfolio of Lokesh Pandey — Frontend Developer, Freelancer &amp; BCA student at Kumaun University from Lalkuan, Nainital, Uttarakhand, India. Building responsive web apps with React, JavaScript, Tailwind CSS, Node.js, Python, and Kotlin."
     />
     <meta
       name="keywords"
-      content="Lokesh Pandey, Full-Stack Developer, Software Developer, React, JavaScript, Python, Node.js, Kotlin, Three.js, Portfolio, Kumaun University, Uttarakhand"
+      content="Lokesh Pandey, Lokesh Pandey portfolio, Lokesh Pandey developer, Frontend Developer Uttarakhand, Frontend Developer Lalkuan, Freelance Web Developer India, BCA Kumaun University, React Developer, JavaScript, Tailwind CSS, lokeshpandey-18"
     />
     <meta name="author" content="Lokesh Pandey" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#F7F7F4" />
+    <link rel="canonical" href="https://lokeshpandey.vercel.app/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Lokesh Pandey — Full-Stack Developer &amp; Software Developer" />
+    <meta property="og:site_name" content="Lokesh Pandey Portfolio" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://lokeshpandey.vercel.app/" />
+    <meta property="og:title" content="Lokesh Pandey — Frontend Developer &amp; Freelancer" />
     <meta
       property="og:description"
-      content="The Digital Workspace — Where Code Meets Creativity. Explore web applications, developer tools, Android projects, and software engineering work by Lokesh Pandey."
+      content="Lokesh Pandey is a Frontend Developer, Freelancer, and BCA student at Kumaun University (Uttarakhand, India). Explore his web apps, developer tools, Android projects, and contact details."
     />
-    <meta property="og:image" content="/og-image.svg" />
+    <meta property="og:image" content="https://lokeshpandey.vercel.app/og-image.svg" />
+    <meta property="og:image:alt" content="Lokesh Pandey — Frontend Developer &amp; Freelancer Portfolio" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Lokesh Pandey — Full-Stack Developer &amp; Software Developer" />
+    <meta name="twitter:title" content="Lokesh Pandey — Frontend Developer &amp; Freelancer" />
     <meta
       name="twitter:description"
-      content="Turning Ideas Into Digital Experiences. Portfolio of Lokesh Pandey."
+      content="Official portfolio of Lokesh Pandey — Frontend Developer, Freelancer &amp; BCA student from Lalkuan, Nainital, Uttarakhand, India."
     />
-    <meta name="twitter:image" content="/og-image.svg" />
+    <meta name="twitter:image" content="https://lokeshpandey.vercel.app/og-image.svg" />
+
+    <!-- Structured Data (JSON-LD) for Google Rich Results -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://lokeshpandey.vercel.app/#person",
+            "name": "Lokesh Pandey",
+            "alternateName": "lokeshpandey-18",
+            "url": "https://lokeshpandey.vercel.app/",
+            "image": "https://lokeshpandey.vercel.app/lokesh-monitor.jpg",
+            "email": "mailto:lokeshpandey523@gmail.com",
+            "jobTitle": "Frontend Developer & Freelancer",
+            "description": "Lokesh Pandey is a Frontend Developer, Freelancer, and Bachelor of Computer Applications (BCA) student at Kumaun University from Lalkuan, Nainital, Uttarakhand, India.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Lalkuan, Nainital",
+              "addressRegion": "Uttarakhand",
+              "addressCountry": "IN"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Kumaun University"
+            },
+            "knowsAbout": [
+              "Frontend Development",
+              "React.js",
+              "JavaScript",
+              "TypeScript",
+              "Tailwind CSS",
+              "HTML5",
+              "CSS3",
+              "Node.js",
+              "Express.js",
+              "Python",
+              "Kotlin",
+              "Jetpack Compose",
+              "MySQL",
+              "MongoDB"
+            ],
+            "sameAs": [
+              "https://github.com/lokeshpandey-18",
+              "https://linkedin.com/in/lokesh-pandey-94653b322",
+              "https://hackerrank.com/profile/Lokeshpandey523"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://lokeshpandey.vercel.app/#website",
+            "url": "https://lokeshpandey.vercel.app/",
+            "name": "Lokesh Pandey — Frontend Developer Portfolio",
+            "description": "Official portfolio website of Lokesh Pandey, Frontend Developer and Freelancer from Uttarakhand, India.",
+            "publisher": {
+              "@id": "https://lokeshpandey.vercel.app/#person"
+            },
+            "inLanguage": "en-IN"
+          }
+        ]
+      }
+    </script>
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('lp_theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

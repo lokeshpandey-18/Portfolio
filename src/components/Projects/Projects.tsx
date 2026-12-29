@@ -20,13 +20,13 @@ import { cn } from '../../utils/cn';
 function statusBadgeClass(status: ProjectItem['status']) {
   switch (status) {
     case 'live':
-      return 'bg-emerald-50 text-emerald-800 border-emerald-200';
+      return 'bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800/70';
     case 'offline':
       return 'bg-accent-soft text-accent border-accent/20';
     case 'private':
       return 'bg-violet-tint text-violet-soft border-violet-soft/20';
     case 'unavailable':
-      return 'bg-amber-50 text-amber-800 border-amber-200';
+      return 'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/50 dark:text-amber-300 dark:border-amber-800/70';
     default:
       return 'bg-canvas text-ink border-border';
   }

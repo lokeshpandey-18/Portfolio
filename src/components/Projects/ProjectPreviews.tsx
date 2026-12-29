@@ -301,11 +301,11 @@ export function ProjectPreview({ type }: { type: ProjectPreviewType }) {
     case 'quizverses':
       return (
         <div className="relative flex h-full w-full flex-col items-center justify-center bg-canvas p-6 text-center">
-          <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-amber-200 bg-amber-50 text-amber-700">
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-amber-200 bg-amber-50 text-amber-700 dark:border-amber-800/70 dark:bg-amber-950/50 dark:text-amber-300">
             <AlertCircle className="h-6 w-6" />
           </div>
           <p className="mt-3 font-display text-sm font-bold text-ink">QuizVerses</p>
-          <span className="mt-1.5 rounded-full border border-amber-200 bg-amber-50 px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-wider text-amber-800">
+          <span className="mt-1.5 rounded-full border border-amber-200 bg-amber-50 px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-wider text-amber-800 dark:border-amber-800/70 dark:bg-amber-950/50 dark:text-amber-300">
             Temporarily Unavailable
           </span>
           <p className="mt-2 max-w-[240px] text-[11px] leading-relaxed text-muted">

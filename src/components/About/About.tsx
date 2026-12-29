@@ -48,7 +48,7 @@ export function About() {
                 <div>
                   <h3 className="font-display text-lg font-bold text-ink">{PROFILE.name}</h3>
                   <p className="text-sm text-muted">Frontend Developer &amp; BCA Student</p>
-                  <span className="mt-1 inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 font-mono text-[10px] font-medium text-emerald-800">
+                  <span className="mt-1 inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 font-mono text-[10px] font-medium text-emerald-800 dark:border-emerald-800/70 dark:bg-emerald-950/50 dark:text-emerald-300">
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
                     Freelancing Now
                   </span>

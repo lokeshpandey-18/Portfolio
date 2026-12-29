@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Menu, X } from 'lucide-react';
+import { Menu, Moon, Sun, X } from 'lucide-react';
 import { PROFILE } from '../../data/profile';
 import { useActiveSection } from '../../hooks/useActiveSection';
+import { useTheme } from '../../hooks/useTheme';
 import { cn } from '../../utils/cn';
 
 const NAV_ITEMS = [
@@ -19,6 +20,7 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const activeSection = useActiveSection(NAV_ITEMS.map((item) => item.id));
+  const { theme, toggleTheme } = useTheme();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 28);
@@ -107,15 +109,29 @@ export function Navbar() {
           })}
         </nav>
 
-        {/* Right Action / Mobile Toggle */}
+        {/* Right Action / Theme Toggle / Mobile Toggle */}
         <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={toggleTheme}
+            aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+            title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-border bg-surface text-ink shadow-soft transition-all duration-200 hover:border-accent hover:text-accent"
+          >
+            {theme === 'dark' ? (
+              <Sun className="h-4 w-4 text-amber-400" />
+            ) : (
+              <Moon className="h-4 w-4" />
+            )}
+          </button>
+
           <a
             href="#contact"
             onClick={(e) => {
               e.preventDefault();
               handleNavClick('contact');
             }}
-            className="hidden rounded-full bg-ink px-4 py-2 text-[13px] font-medium text-canvas transition-all duration-200 hover:bg-accent hover:shadow-accent sm:inline-flex"
+            className="hidden rounded-full bg-ink px-4 py-2 text-[13px] font-medium text-canvas transition-all duration-200 hover:bg-accent hover:text-white hover:shadow-accent sm:inline-flex"
           >
             Let's Talk
           </a>

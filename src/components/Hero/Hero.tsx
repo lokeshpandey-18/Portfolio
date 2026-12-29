@@ -57,9 +57,9 @@ export function Hero() {
                 {PROFILE.role}
               </span>
             </div>
-            <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50/90 px-3 py-1.5">
+            <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50/90 px-3 py-1.5 dark:border-emerald-800/70 dark:bg-emerald-950/50">
               <span className="h-1.5 w-1.5 animate-pulse-subtle rounded-full bg-emerald-500" />
-              <span className="font-mono text-[10px] font-medium text-emerald-800">
+              <span className="font-mono text-[10px] font-medium text-emerald-800 dark:text-emerald-300">
                 {PROFILE.availability}
               </span>
             </div>

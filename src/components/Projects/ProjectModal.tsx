@@ -104,7 +104,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               )}
 
               {project.status === 'unavailable' && (
-                <div className="mt-5 flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs leading-relaxed text-amber-900">
+                <div className="mt-5 flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs leading-relaxed text-amber-900 dark:border-amber-800/70 dark:bg-amber-950/40 dark:text-amber-200">
                   <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
                   <span>
                     This deployment is currently marked as temporarily unavailable. The URL is preserved below for future restoration.
