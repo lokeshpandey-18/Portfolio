@@ -1,0 +1,9 @@
+{
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/((?!api/|assets/|favicon.svg|og-image.svg|robots.txt|sitemap.xml|lokesh-monitor.jpg|Lokesh%20Pandey%20Resume.pdf|Lokesh Pandey Resume.pdf).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
