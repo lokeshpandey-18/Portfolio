@@ -103,13 +103,11 @@
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Prevent theme flash on initial load -->
+    <!-- Prevent theme flash on initial load (light mode default) -->
     <script>
       (function () {
         try {
-          var saved = localStorage.getItem('lp_theme');
-          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          if (saved === 'dark' || (!saved && prefersDark)) {
+          if (localStorage.getItem('lp_theme') === 'dark') {
             document.documentElement.classList.add('dark');
           }
         } catch (e) {}
