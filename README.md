@@ -1,42 +1,38 @@
-# Lokesh Pandey — 3D Developer Portfolio
+# Lokesh Pandey — Developer Portfolio
 
-A modern, light-themed, interactive 3D developer portfolio built with **React**, **Vite**, **TypeScript**, **Tailwind CSS**, **Three.js / React Three Fiber**, **Drei**, **GSAP**, and **Framer Motion**.
+Welcome to the personal portfolio website of **Lokesh Pandey**, a BCA student, aspiring **Frontend Developer**, and freelancer based in Lalkuan, Nainital, Uttarakhand, India.
 
-## Features
+This website brings together my background, skills, featured projects, academic journey, certifications, and contact information in one clean, responsive place.
 
-- **Interactive 3D Developer Workspace** (`src/components/3D/`) with mouse-driven parallax, canvas-textured IDE monitor, floating cards, ambient lighting, soft shadows, and graceful WebGL fallback.
-- **Filterable Project Showcase** (`src/data/projects.ts`) covering live deployments, repository-only builds, offline apps (with verified APK download instructions for RRB NTPC CBT-1), private creative work (with privacy protections), and unavailable deployment status handling.
-- **Live GitHub REST API Integration** (`src/components/GitHub/`) with `localStorage` caching, error/rate-limit handling, and privacy filtering.
-- **Centralized Data Architecture** under `src/data/` for easy updates to projects, skills, education, journey, and certifications.
-- **Validated Contact Form + Vercel Serverless API** (`api/contact.ts`) with spam honeypot, server-side validation, and Resend email delivery (no fake success states).
-- **Resume PDF Integration**: Place your original PDF at `public/Lokesh_Pandey_Resume.pdf`.
+## What You'll Find Here
 
-## Local Development
+- **About Me:** An introduction to who I am, my strengths, interests beyond code (cricket and music), and current freelance work.
+- **Technical Skills:** The languages, frontend and backend technologies, databases, Android tools, and computer science foundations I work with.
+- **Featured Projects:** A showcase of my practical projects across web development, developer tools, offline applications, Android apps, and creative work — each clearly labeled by availability status.
+- **GitHub Highlights:** Direct access to my public repositories and profile on GitHub.
+- **Education & Journey:** My academic background and self-driven learning progression.
+- **Certifications:** Listed credentials available on my LinkedIn profile.
+- **Resume Download:** One-click access to download my original resume PDF.
+- **Contact:** A simple way to reach out for frontend opportunities, freelance work, or collaborations.
 
-```bash
-npm install
-npm run dev
-```
+## Featured Projects Included
 
-## Production Build
+- **Fido Collections** — Responsive clothing and ethnic fashion e-commerce website.
+- **Code Inspection / CodeLens Teacher** — Interactive learning tool to inspect code line by line with bilingual explanations and quizzes.
+- **RRB NTPC CBT-1 Preparation App** — Offline exam preparation application with Android APK availability.
+- **Lucky Music** — Offline scheduled Bluetooth music player for Android.
+- **CanvasText Studio** — Browser-based image and PDF text editing tool.
+- **QuizVerses** — Vibe-coded quiz web application (currently marked temporarily unavailable).
+- **Wedding Invitation Website** — Private creative web project (personal details kept private).
+- **Student Record Management System** — Offline console application for managing student academic records.
 
-```bash
-npm run build
-npm run preview
-```
+## Connect With Me
 
-## Environment Variables (Vercel)
+- **Email:** lokeshpandey523@gmail.com
+- **GitHub:** https://github.com/lokeshpandey-18
+- **LinkedIn:** https://linkedin.com/in/lokesh-pandey-94653b322
+- **HackerRank:** https://hackerrank.com/profile/Lokeshpandey523
 
-Copy `.env.example` and configure in your Vercel project settings (never expose secrets with `VITE_`):
+---
 
-- `RESEND_API_KEY` — Your Resend API key for real contact form email delivery.
-- `CONTACT_TO_EMAIL` — Destination inbox (`Lokeshpandey523@gmail.com`).
-- `CONTACT_FROM_EMAIL` — Verified sender address (e.g. `Portfolio <onboarding@resend.dev>`).
-
-## Deployment
-
-1. Push this repository to GitHub.
-2. Import the repository in [Vercel](https://vercel.com/).
-3. Vercel automatically detects Vite (`npm run build` → `dist/`).
-4. Add the environment variables above and place your resume PDF at `public/Lokesh_Pandey_Resume.pdf`.
-5. Deploy.
+© 2026 Lokesh Pandey. All Rights Reserved.
