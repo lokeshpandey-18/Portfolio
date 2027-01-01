@@ -22,10 +22,10 @@ export const PROFILE = {
   },
   resumePath: '/Lokesh%20Pandey%20Resume.pdf',
   aboutParagraphs: [
-    'Lokesh Pandey is a web development enthusiast and BCA student at MIET Kumaon, Kumaun University, from Uttarakhand, India. He is interested in building responsive, user-friendly web applications and solving programming problems.',
-    'His technical interests include frontend development, JavaScript, Python, Java, C, C++, and database management with MySQL and MongoDB.',
-    'Alongside academics, he is currently working on a freelance project and continuously explores modern web technologies, developer tools, and Android development.',
-    'Through this portfolio, he showcases his practical projects, technical skills, academic background, and ongoing development journey.',
+    "I'm Lokesh Pandey, a web development enthusiast and BCA student at MIET Kumaon, Kumaun University, from Uttarakhand, India. I enjoy building responsive, user-friendly web applications and solving programming problems.",
+    'My technical interests include frontend development, JavaScript, Python, Java, C, C++, and database management with MySQL and MongoDB.',
+    'Alongside my degree, I am currently working on a freelance project and continuously exploring modern web technologies, developer tools, and Android development.',
+    'Through this portfolio, I share my practical projects, technical skills, academic background, and ongoing development journey.',
   ],
   hobbies: [
     { label: 'Playing Cricket', detail: 'Teamwork, focus & energy off-screen' },

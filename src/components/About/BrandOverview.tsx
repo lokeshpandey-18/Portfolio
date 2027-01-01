@@ -4,28 +4,28 @@ import { PROFILE } from '../../data/profile';
 
 const QA_ITEMS = [
   {
-    q: 'Who is Lokesh Pandey?',
-    a: 'Lokesh Pandey is a frontend and web developer, freelancer, and Bachelor of Computer Applications (BCA) student at MIET Kumaon, Kumaun University, from Lalkuan, Nainital, Uttarakhand, India.',
+    q: 'Who am I?',
+    a: "I'm Lokesh Pandey — a frontend and web developer, freelancer, and Bachelor of Computer Applications (BCA) student at MIET Kumaon, Kumaun University, from Lalkuan, Nainital, Uttarakhand, India.",
   },
   {
-    q: 'What does Lokesh Pandey do?',
-    a: 'He focuses on frontend development, responsive web design, and practical software projects. Alongside his degree, he is currently working on a freelance project and building web and Android applications.',
+    q: 'What do I do?',
+    a: 'I focus on frontend development, responsive web design, and building practical software projects. Alongside my degree, I am currently working on a freelance project while creating web and Android applications.',
   },
   {
-    q: 'What technologies does Lokesh Pandey work with?',
-    a: 'His skills include HTML5, CSS3, JavaScript, TypeScript, React.js, Tailwind CSS, Python, Java, C, C++, MySQL, MongoDB, Node.js, Express.js, Kotlin, Jetpack Compose, Git, and GitHub.',
+    q: 'What technologies do I work with?',
+    a: 'I work with HTML5, CSS3, JavaScript, TypeScript, React.js, Tailwind CSS, Python, Java, C, C++, MySQL, MongoDB, Node.js, Express.js, Kotlin, Jetpack Compose, Git, and GitHub.',
   },
   {
-    q: 'What projects has Lokesh Pandey built?',
-    a: 'His verified projects include Fido Collections (clothing & ethnic fashion e-commerce platform), Code Inspection / CodeLens Teacher (interactive code learning tool), RRB NTPC CBT-1 Preparation App (offline exam prep), Lucky Music (offline scheduled Android music player), CanvasText Studio (browser-based image & PDF text editor), QuizVerses, a private Wedding Invitation Website, and a C-based Student Record Management System.',
+    q: 'What projects have I built?',
+    a: 'My projects include Fido Collections (clothing & ethnic fashion e-commerce platform), Code Inspection / CodeLens Teacher (interactive code learning tool), RRB NTPC CBT-1 Preparation App (offline exam prep), Lucky Music (offline scheduled Android music player), CanvasText Studio (browser-based image & PDF text editor), QuizVerses, a private Wedding Invitation Website, and a C-based Student Record Management System.',
   },
   {
-    q: "What is Lokesh Pandey's educational background?",
-    a: 'He is pursuing a Bachelor of Computer Applications (BCA, 2024–2027) at MIET Kumaon, affiliated with Kumaun University. He completed Intermediate (CBSE, 69.4%) at Atal Utkrisht Govt. Intercollege and High School (UK Board, 79.0%) at N.K.B Public High School.',
+    q: 'What is my educational background?',
+    a: 'I am pursuing a Bachelor of Computer Applications (BCA, 2024–2027) at MIET Kumaon, affiliated with Kumaun University. Previously, I completed Intermediate (CBSE, 69.4%) at Atal Utkrisht Govt. Intercollege and High School (UK Board, 79.0%) at N.K.B Public High School.',
   },
   {
-    q: "Where can people find Lokesh Pandey's projects?",
-    a: 'You can explore his projects directly in the Featured Projects section on this portfolio or inspect his public repositories on GitHub (@lokeshpandey-18). His certifications are uploaded on LinkedIn.',
+    q: 'Where can you find my projects?',
+    a: 'You can explore my projects right here in the Featured Projects section or browse my public repositories on GitHub (@lokeshpandey-18). All my certificates are uploaded on my LinkedIn profile.',
   },
 ];
 
@@ -55,7 +55,7 @@ export function BrandOverview() {
               Frequently asked questions
             </h2>
             <p className="mt-2.5 text-sm leading-relaxed text-muted">
-              A concise, factual summary of Lokesh Pandey’s background, skills, projects, and education.
+              A quick introduction in my own words — covering my background, skills, projects, and education.
             </p>
           </div>
 
