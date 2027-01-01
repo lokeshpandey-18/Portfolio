@@ -21,6 +21,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     skills: [
       { name: 'JavaScript', tag: 'ES6+', short: 'JS' },
       { name: 'Python', tag: 'Scripting & Tools', short: 'Py' },
+      { name: 'Java', tag: 'OOP & Core', short: 'JV' },
       { name: 'C++', tag: 'OOP & DSA', short: 'C++' },
       { name: 'SQL', tag: 'Relational Queries', short: 'SQL' },
       { name: 'C', tag: 'Fundamentals', short: 'C' },

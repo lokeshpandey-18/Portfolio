@@ -8,6 +8,7 @@ import { GitHubSection } from './components/GitHub/GitHubSection';
 import { Education } from './components/Education/Education';
 import { Journey } from './components/Journey/Journey';
 import { Certifications } from './components/Certifications/Certifications';
+import { BrandOverview } from './components/About/BrandOverview';
 import { Contact } from './components/Contact/Contact';
 import { Footer } from './components/Footer/Footer';
 
@@ -25,6 +26,7 @@ export function App() {
           <Education />
           <Journey />
           <Certifications />
+          <BrandOverview />
           <Contact />
         </main>
         <Footer />

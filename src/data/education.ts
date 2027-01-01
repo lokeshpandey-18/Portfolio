@@ -14,7 +14,7 @@ export const EDUCATION: EducationItem[] = [
   {
     id: 'bca',
     degree: 'Bachelor of Computer Applications',
-    institution: 'Kumaun University',
+    institution: 'MIET Kumaon, Kumaun University',
     boardOrUniversity: 'Undergraduate Degree',
     period: '2024 – 2027',
     scoreLabel: 'Current Aggregate',

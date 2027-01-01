@@ -65,12 +65,13 @@ export function Hero() {
             </div>
           </div>
 
-          <p className="hero-reveal mb-2 font-display text-sm font-semibold uppercase tracking-[0.18em] text-accent">
-            {PROFILE.name}
-          </p>
-
-          <h1 className="hero-reveal text-balance font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.035em] text-ink sm:text-5xl xl:text-[3.75rem]">
-            {PROFILE.headline}
+          <h1 className="hero-reveal">
+            <span className="mb-2 block font-display text-sm font-semibold uppercase tracking-[0.18em] text-accent">
+              {PROFILE.name}
+            </span>
+            <span className="block text-balance font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.035em] text-ink sm:text-5xl xl:text-[3.75rem]">
+              {PROFILE.headline}
+            </span>
           </h1>
 
           <p className="hero-reveal mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-[1.06rem]">

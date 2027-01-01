@@ -9,7 +9,8 @@ export const PROFILE = {
   heroDescription:
     'Aspiring Frontend Developer focused on UI craftsmanship, problem-solving and building meaningful web experiences through code and creativity.',
   location: 'Lalkuan, Nainital, Uttarakhand, India',
-  degree: 'Bachelor of Computer Applications',
+  degree: 'Bachelor of Computer Applications (BCA)',
+  college: 'MIET Kumaon',
   university: 'Kumaun University',
   graduation: '2027',
   email: 'Lokeshpandey523@gmail.com',
@@ -21,10 +22,10 @@ export const PROFILE = {
   },
   resumePath: '/Lokesh%20Pandey%20Resume.pdf',
   aboutParagraphs: [
-    'I am a Bachelor of Computer Applications student focused on becoming a Frontend Developer, with a strong interest in clean UI, modern web technologies and problem-solving.',
-    'I am currently working on a freelance project while continuing to build responsive web applications and practical software tools.',
-    'My core interests include frontend engineering, React.js, Tailwind CSS, JavaScript, database-backed web apps, Android development and developer utilities.',
-    'I continuously explore new technologies and enjoy turning ideas into polished, working digital experiences.',
+    'Lokesh Pandey is a web development enthusiast and BCA student at MIET Kumaon, Kumaun University, from Uttarakhand, India. He is interested in building responsive, user-friendly web applications and solving programming problems.',
+    'His technical interests include frontend development, JavaScript, Python, Java, C, C++, and database management with MySQL and MongoDB.',
+    'Alongside academics, he is currently working on a freelance project and continuously explores modern web technologies, developer tools, and Android development.',
+    'Through this portfolio, he showcases his practical projects, technical skills, academic background, and ongoing development journey.',
   ],
   hobbies: [
     { label: 'Playing Cricket', detail: 'Teamwork, focus & energy off-screen' },

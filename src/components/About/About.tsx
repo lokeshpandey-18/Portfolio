@@ -15,7 +15,7 @@ import { PROFILE } from '../../data/profile';
 const INFO_CARDS = [
   { icon: MapPin, label: 'Location', value: PROFILE.location },
   { icon: GraduationCap, label: 'Degree', value: PROFILE.degree },
-  { icon: Sparkles, label: 'University', value: PROFILE.university },
+  { icon: Sparkles, label: 'College & University', value: `${PROFILE.college}, ${PROFILE.university}` },
   { icon: Calendar, label: 'Expected Graduation', value: PROFILE.graduation },
 ];
 
@@ -36,7 +36,7 @@ export function About() {
               01 — About Me
             </p>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-              Curious builder focused on practical, thoughtful software.
+              About Lokesh Pandey
             </h2>
 
             {/* Minimal Personal Profile Card */}
