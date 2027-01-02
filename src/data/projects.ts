@@ -128,20 +128,21 @@ export const PROJECTS: ProjectItem[] = [
     statusLabel: 'Offline Application',
     featured: true,
     description:
-      'An offline-ready application designed for RRB NTPC CBT-1 exam preparation, built with React, TypeScript, Tailwind CSS, and packaged for Android using Capacitor.',
+      'An offline-ready RRB NTPC CBT-1 exam preparation app featuring a 1000-Q Hinglish question bank, mocks, PYQs, study textbook, weak topic analytics, and dark mode — packaged as an Android APK.',
     longDescription:
-      'Built to help aspirants prepare for the RRB NTPC CBT-1 exam without relying on constant internet connectivity. The application combines a responsive React + TypeScript + Vite interface with Capacitor Android packaging, and includes a prebuilt APK directly inside the repository.',
+      'Built to help aspirants prepare for the RRB NTPC UG CBT-1 exam without relying on constant internet connectivity. Now upgraded to v2 with a 1000-question Hinglish bank, 4 Jan Special set, Weak Topic Analytics, dark mode, mock tests, PYQs, and study textbook — built with React, TypeScript, Vite, Tailwind CSS, and Capacitor.',
     features: [
-      'Dedicated offline exam preparation experience',
+      '1000-question Hinglish bank with mock tests, PYQs & study textbook',
+      '4 Jan Special practice set and Weak Topic Analytics',
+      'Dark mode support for comfortable offline studying',
       'Built with React, TypeScript, Vite, and Tailwind CSS',
-      'Packaged as an Android app using Capacitor',
-      'Prebuilt RRB-NTPC-UG-Prep.apk included in the repository',
+      'Packaged as an Android app using Capacitor (v2 APK, ~4.1 MB)',
     ],
     techStack: ['React.js', 'TypeScript', 'Tailwind CSS', 'Vite', 'Capacitor', 'Android'],
     githubUrl: 'https://github.com/lokeshpandey-18/rrb_cbt1-',
-    apkUrl: 'https://github.com/lokeshpandey-18/rrb_cbt1-/raw/main/RRB-NTPC-UG-Prep.apk',
+    apkUrl: 'https://github.com/lokeshpandey-18/rrb_cbt1-/raw/main/RRB-NTPC-UG-Prep-v2.apk',
     apkInstructions: [
-      'Download RRB-NTPC-UG-Prep.apk from the verified GitHub repository.',
+      'Download RRB-NTPC-UG-Prep-v2.apk (~4.1 MB) from the verified GitHub repository.',
       'Open Files / File Manager on your Android device and tap the APK file.',
       'Allow "Install from unknown sources" for your browser or file manager when prompted.',
       'Complete installation and launch the app offline anytime.',

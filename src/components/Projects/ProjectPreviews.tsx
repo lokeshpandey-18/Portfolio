@@ -149,7 +149,7 @@ export function ProjectPreview({ type }: { type: ProjectPreviewType }) {
           </div>
 
           <div className="mt-4 grid grid-cols-2 gap-2.5">
-            {['Mathematics', 'General Intelligence', 'General Awareness', 'Mock Practice'].map(
+            {['1000-Q Hinglish', 'Mock & PYQ Bank', 'Weak Topic Stats', 'Dark Mode'].map(
               (topic) => (
                 <div
                   key={topic}
@@ -163,9 +163,9 @@ export function ProjectPreview({ type }: { type: ProjectPreviewType }) {
           </div>
 
           <div className="mt-3 flex items-center justify-between rounded-xl border border-accent/20 bg-surface/90 px-3.5 py-2.5">
-            <span className="font-mono text-[10px] text-muted">RRB-NTPC-UG-Prep.apk</span>
+            <span className="font-mono text-[10px] text-muted">RRB-NTPC-UG-Prep-v2.apk</span>
             <span className="rounded-md bg-accent px-2 py-0.5 text-[10px] font-semibold text-white">
-              Capacitor Android
+              v2 Android
             </span>
           </div>
         </div>
