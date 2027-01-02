@@ -210,21 +210,22 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'quizverses',
     index: '06',
-    title: 'QuizVerses',
-    subtitle: 'Vibe-Coded Quiz & Web Application',
+    title: 'QuizVerse',
+    subtitle: 'Gamified Quiz & Trivia Web Application (Vibe Coded)',
     category: 'Web Development',
-    status: 'unavailable',
-    statusLabel: 'Temporarily Unavailable',
+    status: 'live',
+    statusLabel: 'Live Project',
     description:
-      'A vibe-coded web-based quiz application currently marked as temporarily unavailable while deployment details are being restored.',
+      'A vibe-coded modern gamified quiz and trivia web application designed for engaging aptitude practice — live on Netlify.',
     longDescription:
-      'QuizVerses is a vibe-coded (AI-assisted) quiz web application listed here as a reference to its existing deployment. The live link is preserved, and full verified details will be published once the deployment is restored.',
+      'QuizVerse is a vibe-coded (AI-assisted) modern gamified quiz and trivia web application built for interactive aptitude and knowledge practice. Now active and publicly accessible on Netlify.',
     features: [
+      'Gamified quiz and trivia web experience',
       'Built through vibe coding (AI-assisted rapid development)',
-      'Deployment link preserved for future restoration',
+      'Live and publicly accessible on Netlify',
     ],
-    techStack: ['Web Application', 'Vibe Coded'],
-    liveUrl: 'https://quizverses.netlify.app/',
+    techStack: ['Web Application', 'Vibe Coded', 'Netlify'],
+    liveUrl: 'https://aptitudequizverse.netlify.app/',
     previewType: 'quizverses',
   },
   {

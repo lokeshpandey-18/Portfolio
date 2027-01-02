@@ -66,7 +66,7 @@ export function Navbar() {
             {PROFILE.initials}
             <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-canvas bg-accent" />
           </span>
-          <span className="hidden font-display text-sm font-semibold tracking-tight text-ink sm:inline">
+          <span className="font-display text-sm font-semibold tracking-tight text-ink">
             Lokesh Pandey
           </span>
         </a>

@@ -1,5 +1,4 @@
 import {
-  AlertCircle,
   BookOpen,
   CheckCircle2,
   Heart,
@@ -300,16 +299,44 @@ export function ProjectPreview({ type }: { type: ProjectPreviewType }) {
 
     case 'quizverses':
       return (
-        <div className="relative flex h-full w-full flex-col items-center justify-center bg-canvas p-6 text-center">
-          <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-amber-200 bg-amber-50 text-amber-700 dark:border-amber-800/70 dark:bg-amber-950/50 dark:text-amber-300">
-            <AlertCircle className="h-6 w-6" />
+        <div className="relative flex h-full w-full flex-col justify-between overflow-hidden bg-gradient-to-br from-[#F2F1FD] via-[#EEF2FC] to-[#F7F7F4] p-5">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-violet-soft text-white shadow-sm">
+                <Sparkles className="h-4 w-4" />
+              </span>
+              <div>
+                <p className="font-display text-xs font-bold text-ink">QuizVerse</p>
+                <p className="text-[10px] text-muted">Gamified Quiz &amp; Trivia</p>
+              </div>
+            </div>
+            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-1 text-[10px] font-semibold text-emerald-800 ring-1 ring-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:ring-emerald-800/70">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+              Live
+            </span>
           </div>
-          <p className="mt-3 font-display text-sm font-bold text-ink">QuizVerses</p>
-          <span className="mt-1.5 rounded-full border border-amber-200 bg-amber-50 px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-wider text-amber-800 dark:border-amber-800/70 dark:bg-amber-950/50 dark:text-amber-300">
-            Temporarily Unavailable
-          </span>
-          <p className="mt-2 max-w-[240px] text-[11px] leading-relaxed text-muted">
-            Vibe-coded quiz web app. Deployment link preserved while service is offline.
+
+          <div className="mt-4 rounded-xl border border-border bg-surface p-3.5 shadow-sm">
+            <p className="font-mono text-[9px] uppercase tracking-wider text-violet-soft">
+              Aptitude Quiz
+            </p>
+            <p className="mt-1 text-xs font-semibold text-ink">
+              Interactive gamified trivia &amp; aptitude challenges
+            </p>
+            <div className="mt-3 grid grid-cols-2 gap-2">
+              {['Live on Netlify', 'Vibe Coded'].map((tag) => (
+                <div
+                  key={tag}
+                  className="rounded-lg bg-canvas px-2.5 py-1.5 text-center font-mono text-[10px] font-medium text-ink"
+                >
+                  {tag}
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <p className="mt-3 truncate font-mono text-[10px] text-subtle">
+            aptitudequizverse.netlify.app
           </p>
         </div>
       );
